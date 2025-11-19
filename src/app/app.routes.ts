@@ -12,7 +12,8 @@ import { DashboardComponent } from './components/dashboard/dashboard';
 import { LoginComponent } from './components/login/login';
 
 
-export const appRoutes: Routes = [
+export const appRoutes: Routes = [ 
+
   { path: '', component: LoginComponent },
   { path: 'dashboard', component: DashboardComponent },
   { path: 'usuarios', component: UsuarioListComponent },

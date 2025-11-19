@@ -24,8 +24,6 @@ import { ExtratoComponent } from './components/extrato/extrato';
   imports: [
     CommonModule,
     RouterOutlet,
-
-    // AQUI VAI TODOS OS COMPONENTES QUE SUA APLICAÇÃO PRECISA
     LoginComponent,
     DashboardComponent,
     UsuarioListComponent,
