@@ -1,0 +1,21 @@
+.cards {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.card {
+  flex: 1;
+  background: #1976d2;
+  color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card:hover {
+  background: #1565c0;
+  cursor: pointer;
+}

@@ -1,0 +1,16 @@
+nav {
+  display: flex;
+  gap: 12px;
+  background: #1976d2;
+  padding: 12px;
+}
+
+nav a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}

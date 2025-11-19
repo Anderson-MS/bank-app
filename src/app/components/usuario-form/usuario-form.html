@@ -1,0 +1,19 @@
+<div class="container">
+  <h2>{{ editingId ? 'Editar' : 'Novo' }} Cliente</h2>
+  <form [formGroup]="form" (ngSubmit)="save()">
+    <label>Nome<input formControlName="nome" /></label>
+    <label>Data Nasc<input type="date" formControlName="dataNascimento" /></label>
+    <label>Status
+      <select formControlName="statusCivil">
+        <option value="solteiro">Solteiro</option>
+        <option value="casado">Casado</option>
+      </select>
+    </label>
+    <label>CPF<input formControlName="cpf" /></label>
+    <label>Telefone<input formControlName="telefone" /></label>
+
+    <button type="submit">Salvar</button>
+    <button type="button" (click)="router.navigate(['/usuarios'])">Cancelar</button>
+  </form>
+</div>
+

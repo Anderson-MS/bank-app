@@ -1,0 +1,10 @@
+<div class="container">
+  <h2>Depósito</h2>
+  <label>Conta
+    <select [(ngModel)]="model.contaId" name="conta">
+      <option *ngFor="let c of contas" [value]="c.id">{{c.numero}} - {{c.tipo}}</option>
+    </select>
+  </label>
+  <label>Valor <input type="number" [(ngModel)]="model.valor" name="valor"/></label>
+  <button (click)="submit()">Depositar</button>
+</div>

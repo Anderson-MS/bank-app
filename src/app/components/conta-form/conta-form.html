@@ -1,0 +1,15 @@
+<div class="container">
+  <h2>Criar Conta</h2>
+  <label>Cliente
+    <select [(ngModel)]="model.usuarioId" name="usuario">
+      <option *ngFor="let u of usuarios" [value]="u.id">{{u.nome}} - {{u.cpf}}</option>
+    </select>
+  </label>
+  <label>Tipo
+    <select [(ngModel)]="model.tipo" name="tipo">
+      <option value="corrente">Corrente</option>
+      <option value="poupanca">Poupança</option>
+    </select>
+  </label>
+  <button (click)="save()">Criar</button>
+</div>

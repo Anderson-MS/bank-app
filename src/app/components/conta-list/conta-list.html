@@ -1,0 +1,14 @@
+<div class="container">
+  <h2>Contas</h2>
+  <button routerLink="/contas/novo">Nova Conta</button>
+  <table>
+    <tr><th>Numero</th><th>Tipo</th><th>Saldo</th><th>Ações</th></tr>
+    <tr *ngFor="let c of contas">
+      <td>{{c.numero}}</td><td>{{c.tipo}}</td><td>{{c.saldo | number:'1.2-2'}}</td>
+      <td>
+        <a [routerLink]="['/contas', c.id, 'extrato']">Extrato</a>
+        <a [routerLink]="['/contas', c.id, 'extrato']">Extrato</a>
+      </td>
+    </tr>
+  </table>
+</div>

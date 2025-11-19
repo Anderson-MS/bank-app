@@ -1,0 +1,15 @@
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+}
+
+button {
+  padding: 8px;
+  background: #c62828;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}

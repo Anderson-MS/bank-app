@@ -1,0 +1,11 @@
+<div class="container">
+  <h2>Extrato</h2>
+  <table>
+    <tr><th>Data</th><th>Tipo</th><th>Valor</th></tr>
+    <tr *ngFor="let t of extrato">
+      <td>{{ t.data | date:'dd/MM/yyyy HH:mm' }}</td>
+      <td>{{ t.tipo }}</td>
+      <td>{{ t.valor | number:'1.2-2' }}</td>
+    </tr>
+  </table>
+</div>

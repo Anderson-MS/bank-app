@@ -1,0 +1,21 @@
+<div class="container">
+  <h2>Clientes</h2>
+  <button routerLink="/usuarios/novo">Novo Cliente</button>
+  <table *ngIf="usuarios.length">
+    <thead>
+      <tr><th>Nome</th><th>CPF</th><th>Telefone</th><th>Ações</th></tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let u of usuarios">
+        <td>{{u.nome}}</td>
+        <td>{{u.cpf}}</td>
+        <td>{{u.telefone}}</td>
+        <td>
+          <button (click)="edit(u.id)">Editar</button>
+          <button (click)="remove(u.id)">Excluir</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <div *ngIf="!usuarios.length && !loading">Nenhum cliente.</div>
+</div>
