@@ -9,6 +9,8 @@ export default function bootstrap() {
     providers: [
       provideRouter(appRoutes),
       provideServerRendering()
+     
+      
     ]
   });
 }

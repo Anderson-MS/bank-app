@@ -1,6 +1,5 @@
 import { Routes } from '@angular/router';
 
-import { LoginComponent } from './components/login/login';
 import { UsuarioListComponent } from './components/usuario-list/usuario-list';
 import { UsuarioFormComponent } from './components/usuario-form/usuario-form';
 import { ContaListComponent } from './components/conta-list/conta-list';
@@ -10,6 +9,8 @@ import { TransacaoSaqueComponent } from './components/transacao-saque/transacao-
 import { TransacaoTransferenciaComponent } from './components/transacao-transferencia/transacao-transferencia';
 import { ExtratoComponent } from './components/extrato/extrato';
 import { DashboardComponent } from './components/dashboard/dashboard';
+import { LoginComponent } from './components/login/login';
+
 
 export const appRoutes: Routes = [
   { path: '', component: LoginComponent },
